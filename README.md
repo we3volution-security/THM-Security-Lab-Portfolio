@@ -1,3 +1,7 @@
+> **Archived.** Superseded by [cybersecurity-portfolio](https://github.com/we3volution-security/cybersecurity-portfolio).
+> Kept as a record of the original structure and commit history.
+
+
 # Cybersecurity Portfolio
 
 ## Practical IT & Cybersecurity Development
